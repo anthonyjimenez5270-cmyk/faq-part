@@ -1,0 +1,59 @@
+.faq-section {
+    max-width: 800px;
+    margin: 0 auto; /* centers horizontally */
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Container */
+.faq-item {
+    background: #161B22;
+    border: 1px solid #30363D;
+    border-radius: 10px;
+    margin: 15px auto;
+    width: 90%;
+    padding: 10px 15px;
+    transition: 0.3s;
+    text-align: left;
+}
+
+/* Question */
+.faq-item summary {
+    cursor: pointer;
+    font-size: 16px;
+    color: #E6EDF3;
+    font-weight: 500;
+    list-style: none;
+    position: relative;
+}
+
+/* Remove default arrow */
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Custom + icon */
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+/* When open */
+.faq-item[open] summary::after {
+    content: "-";
+}
+
+/* Answer */
+.faq-item p {
+    margin-top: 10px;
+    color: #9DA5B4;
+    line-height: 1.6;
+}
+
+/* Hover effect */
+.faq-item:hover {
+    box-shadow: 0 0 10px rgba(0, 173, 239, 0.2);
+}
